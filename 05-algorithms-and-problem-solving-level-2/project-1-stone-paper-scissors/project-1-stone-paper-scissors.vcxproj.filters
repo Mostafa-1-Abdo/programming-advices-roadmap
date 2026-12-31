@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="project-1-stone-aper-scissors.cpp">
+    <ClCompile Include="project-1-stone-paper-scissors.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
