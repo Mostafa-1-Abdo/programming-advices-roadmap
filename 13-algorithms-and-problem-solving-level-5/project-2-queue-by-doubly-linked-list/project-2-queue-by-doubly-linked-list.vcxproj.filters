@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Project 2 - Queue By Doubly Linked List.cpp">
+    <ClCompile Include="project-2-queue-by-doubly-linked-list.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Project 3 - Stack By Doubly Linked List.cpp">
+    <ClCompile Include="project-3-stack-by-doubly-linked-list.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

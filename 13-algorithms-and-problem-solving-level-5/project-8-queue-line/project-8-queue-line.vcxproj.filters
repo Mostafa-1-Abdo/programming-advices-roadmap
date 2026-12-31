@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Project 8 - Queue Application (Queue Line).cpp">
+    <ClCompile Include="project-8-queue-line.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
